@@ -2,13 +2,13 @@
 
 ![Elementara install guide](thumbnail.png)
 
-Elemental bending mod for **Minecraft Java 26.2** (Fabric): water, earth, fire and air.
+**Made by TeilonHD** · Elemental bending mod for **Minecraft Java 26.2** (Fabric): water, earth, fire and air.
 
 ## ⬇️ Download
 
 **[elementara-0.1.0.jar](https://github.com/teilonhd-debug/elementara-download/raw/main/elementara-0.1.0.jar)** (61 MB)
 
-SHA-256: `34eb5603787bab4e99f9298901b3059be13540126432b82d11af7446c7ff2a83`
+SHA-256: `ddd160f86477767e4bca5f167b6fd4d03ea53888684d5545e183cf0fab9a28a7`
 
 🎬 **Install video:** [install_guide.mp4](https://github.com/teilonhd-debug/elementara-download/raw/main/install_guide.mp4) (2:33)
 
@@ -54,4 +54,11 @@ Du brauchst **Minecraft Java Edition 26.2** mit dem offiziellen Launcher.
 
 ---
 
-© TeilonHD – All rights reserved. Please share this page, not the file itself.
+## License / Lizenz
+
+**© 2026 TeilonHD – All rights reserved / Alle Rechte vorbehalten.** Not open source.
+
+- ✅ Download from this page and play (single player, your own servers, videos and streams with credit to TeilonHD)
+- ❌ No re-uploads, no modified versions, no selling, no using parts in other projects, no claiming it as your own; modpacks only with written permission
+
+Please share **this page**, not the file. Full text: [LICENSE.txt](LICENSE.txt)
