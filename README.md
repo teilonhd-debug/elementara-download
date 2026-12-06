@@ -8,7 +8,7 @@
 
 **[elementara-0.1.0.jar](https://github.com/teilonhd-debug/elementara-download/raw/main/elementara-0.1.0.jar)** (61 MB)
 
-SHA-256: `ddd160f86477767e4bca5f167b6fd4d03ea53888684d5545e183cf0fab9a28a7`
+SHA-256: `92d4e0bf9363f93d68cb6b90085fc938aee573b384b32243d9df385aa0542065`
 
 🎬 **Install video:** [install_guide.mp4](https://github.com/teilonhd-debug/elementara-download/raw/main/install_guide.mp4) (2:33)
 
